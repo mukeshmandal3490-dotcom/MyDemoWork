@@ -1,0 +1,9 @@
+mynew_venv/
+.idea/
+__pycache__/
+.pytest_cache/
+Reports/
+allure_reports/
+allure-report/
+Log/
+*.pyc
